@@ -1,4 +1,4 @@
-# INTR-UP
+# INTR-AI
 
 ## Clone the repository
 ```sh
