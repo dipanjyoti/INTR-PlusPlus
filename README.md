@@ -15,9 +15,12 @@ source env_setup.sh
 ```
 
 
-[Download CUB INTR-UP Checkpoint](https://o365tsukuba-my.sharepoint.com/:f:/g/personal/paul_dipanjyoti_ga_u_tsukuba_ac_jp/EoXoYxpzh9BEklkvbq0XbNYB67QBhn7dKzVIR9fpUxVuwA?e=PyJqWr) 
+[Download CUB INTR++ Checkpoint](https://o365tsukuba-my.sharepoint.com/:f:/g/personal/paul_dipanjyoti_ga_u_tsukuba_ac_jp/EoXoYxpzh9BEklkvbq0XbNYB67QBhn7dKzVIR9fpUxVuwA?e=PyJqWr) 
 
-[Download GBCU INTR-UP Checkpoint](https://o365tsukuba-my.sharepoint.com/:f:/g/personal/paul_dipanjyoti_ga_u_tsukuba_ac_jp/EvXDYv1cNKtArJYknsmMk9UBO1yCEpwJEpJpwSIc2ALoTA?e=5rUlRm) 
+[Download GBCU INTR++ Checkpoint](https://o365tsukuba-my.sharepoint.com/:f:/g/personal/paul_dipanjyoti_ga_u_tsukuba_ac_jp/EvXDYv1cNKtArJYknsmMk9UBO1yCEpwJEpJpwSIc2ALoTA?e=5rUlRm) 
+
+
+[Download CAR INTR++ Checkpoint](https://drive.google.com/file/d/1NcTzU5dqIMAUtqfkZSmcSNsCzz8smHR3/view?usp=drive_link) 
 
 
 ## Data Preparation
